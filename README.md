@@ -7,4 +7,3 @@
 - 📫 How to reach me: [E-mail](mailto:rwguerra@gmail.com), [LinkedIn](https://www.linkedin.com/in/guerraricardo/)
 - ⚡ Fun fact: My first undergraduation was in law, i'm a lawyer!
 
-![Github stats](https://github-readme-stats.vercel.app/api?username=rwguerra)
